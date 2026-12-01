@@ -6,7 +6,7 @@ const validate = (schema) => (req, res, next) => {
   }
 
   try {
-    schema.parse(req.body);
+    req.body = schema.parse(req.body);
     next();
   } catch (error) {
     const errorMsg = error.errors ? error.errors.map((e) => e.message).join(", ") : error.message;
