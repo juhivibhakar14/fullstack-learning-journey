@@ -1,6 +1,6 @@
-const TaskModel = require("../models/task.model");
-const AppError = require("../utils/AppError");
-const { ALLOWED_STATUSES } = require("../validators/task.schema");
+import TaskModel from "../models/task.model.js";
+import AppError from "../utils/AppError.js";
+import { ALLOWED_STATUSES } from "../validators/task.schema.js";
 
 const taskService = {
   async getTasks(projectId, { status } = {}) {
@@ -39,4 +39,4 @@ const taskService = {
   }
 };
 
-module.exports = taskService;
+export default taskService;

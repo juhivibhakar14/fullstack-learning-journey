@@ -1,5 +1,5 @@
-const UserModel = require("../models/user.model");
-const { signToken } = require("../utils/jwt");
+import UserModel from "../models/user.model.js";
+import { signToken } from "../utils/jwt.js";
 
 const authService = {
   async register(data) {
@@ -14,4 +14,4 @@ const authService = {
   }
 };
 
-module.exports = authService;
+export default authService;

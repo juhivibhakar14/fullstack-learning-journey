@@ -1,8 +1,8 @@
-const { Router } = require("express");
-const projectController = require("../controllers/project.controller");
-const authenticate = require("../middleware/auth");
-const validate = require("../middleware/validate");
-const { projectSchema } = require("../validators/project.schema");
+import { Router } from "express";
+import * as projectController from "../controllers/project.controller.js";
+import authenticate from "../middleware/auth.js";
+import validate from "../middleware/validate.js";
+import { projectSchema } from "../validators/project.schema.js";
 
 const router = Router();
 
@@ -11,4 +11,4 @@ router.use(authenticate);
 router.get("/", projectController.getProjects);
 router.post("/", validate(projectSchema), projectController.createProject);
 
-module.exports = router;
+export default router;

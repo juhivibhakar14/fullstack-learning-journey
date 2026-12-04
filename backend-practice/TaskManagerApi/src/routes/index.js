@@ -1,8 +1,8 @@
-const { Router } = require("express");
-const authRoutes = require("./auth.routes");
-const userRoutes = require("./user.routes");
-const projectRoutes = require("./project.routes");
-const taskRoutes = require("./task.routes");
+import { Router } from "express";
+import authRoutes from "./auth.routes.js";
+import userRoutes from "./user.routes.js";
+import projectRoutes from "./project.routes.js";
+import taskRoutes from "./task.routes.js";
 
 const router = Router();
 
@@ -11,4 +11,4 @@ router.use("/users", userRoutes);
 router.use("/projects", projectRoutes);
 router.use("/tasks", taskRoutes);
 
-module.exports = router;
+export default router;

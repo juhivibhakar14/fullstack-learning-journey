@@ -1,5 +1,5 @@
-const AppError = require("../utils/AppError");
-const { verifyToken } = require("../utils/jwt");
+import AppError from "../utils/AppError.js";
+import { verifyToken } from "../utils/jwt.js";
 
 const authenticate = (req, res, next) => {
   const authHeader = req.headers.authorization;
@@ -17,4 +17,4 @@ const authenticate = (req, res, next) => {
   }
 };
 
-module.exports = authenticate;
+export default authenticate;

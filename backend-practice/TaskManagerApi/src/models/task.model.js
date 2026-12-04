@@ -49,4 +49,4 @@ const TaskModel = {
   }
 };
 
-module.exports = TaskModel;
+export default TaskModel;

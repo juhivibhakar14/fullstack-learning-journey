@@ -1,4 +1,4 @@
-const ALLOWED_STATUSES = ["pending", "in-progress", "completed"];
+export const ALLOWED_STATUSES = ["pending", "in-progress", "completed"];
 
 function validateTaskPayload(data, { requireTitle }) {
   if (!data || typeof data !== "object" || Array.isArray(data)) {
@@ -35,17 +35,12 @@ function validateTaskPayload(data, { requireTitle }) {
   return sanitized;
 }
 
-const createTaskSchema = {
+export const createTaskSchema = {
   parse: (data) => validateTaskPayload(data, { requireTitle: true })
 };
 
-const updateTaskSchema = {
+export const updateTaskSchema = {
   parse: (data) => validateTaskPayload(data, { requireTitle: false })
 };
 
-module.exports = {
-  ALLOWED_STATUSES,
-  taskSchema: createTaskSchema,
-  createTaskSchema,
-  updateTaskSchema
-};
+export const taskSchema = createTaskSchema;

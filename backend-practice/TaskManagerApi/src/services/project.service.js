@@ -1,4 +1,4 @@
-const ProjectModel = require("../models/project.model");
+import ProjectModel from "../models/project.model.js";
 
 const projectService = {
   async getProjects(userId) {
@@ -9,4 +9,4 @@ const projectService = {
   }
 };
 
-module.exports = projectService;
+export default projectService;

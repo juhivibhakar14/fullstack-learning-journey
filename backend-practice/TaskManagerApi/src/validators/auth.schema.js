@@ -1,6 +1,4 @@
 // Zod schema stub for authentication validation
-const authSchema = {
+export const authSchema = {
   parse: (data) => data
 };
-
-module.exports = { authSchema };

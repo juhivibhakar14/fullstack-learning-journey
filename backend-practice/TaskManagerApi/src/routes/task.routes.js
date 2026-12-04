@@ -1,8 +1,8 @@
-const { Router } = require("express");
-const taskController = require("../controllers/task.controller");
-const authenticate = require("../middleware/auth");
-const validate = require("../middleware/validate");
-const { createTaskSchema, updateTaskSchema } = require("../validators/task.schema");
+import { Router } from "express";
+import * as taskController from "../controllers/task.controller.js";
+import authenticate from "../middleware/auth.js";
+import validate from "../middleware/validate.js";
+import { createTaskSchema, updateTaskSchema } from "../validators/task.schema.js";
 
 const router = Router({ mergeParams: true });
 
@@ -14,4 +14,4 @@ router.get("/:id", taskController.getTaskById);
 router.patch("/:id", validate(updateTaskSchema), taskController.updateTask);
 router.delete("/:id", taskController.deleteTask);
 
-module.exports = router;
+export default router;

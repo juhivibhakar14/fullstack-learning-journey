@@ -1,4 +1,4 @@
-const AppError = require("../utils/AppError");
+import AppError from "../utils/AppError.js";
 
 const validate = (schema) => (req, res, next) => {
   if (!schema || typeof schema.parse !== "function") {
@@ -14,4 +14,4 @@ const validate = (schema) => (req, res, next) => {
   }
 };
 
-module.exports = validate;
+export default validate;

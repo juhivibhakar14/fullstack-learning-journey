@@ -1,6 +1,6 @@
-const env = require("./env");
+import env from "./env.js";
 
-const connectDB = async () => {
+export const connectDB = async () => {
   try {
     // Database connection logic (e.g. PostgreSQL pg pool, Prisma, or MongoDB mongoose)
     console.log("Database connection initialized...");
@@ -10,5 +10,3 @@ const connectDB = async () => {
     process.exit(1);
   }
 };
-
-module.exports = { connectDB };

@@ -1,7 +1,7 @@
-const express = require("express");
-const routes = require("./routes");
-const notFound = require("./middleware/notFound");
-const errorHandler = require("./middleware/errorHandler");
+import express from "express";
+import routes from "./routes/index.js";
+import notFound from "./middleware/notFound.js";
+import errorHandler from "./middleware/errorHandler.js";
 
 const app = express();
 
@@ -33,4 +33,4 @@ app.use(notFound);
 // Global Error Handler
 app.use(errorHandler);
 
-module.exports = app;
+export default app;

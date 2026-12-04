@@ -1,7 +1,5 @@
-const asyncHandler = require("../utils/asyncHandler");
+import asyncHandler from "../utils/asyncHandler.js";
 
-const getProfile = asyncHandler(async (req, res) => {
+export const getProfile = asyncHandler(async (req, res) => {
   res.status(200).json({ success: true, user: req.user });
 });
-
-module.exports = { getProfile };

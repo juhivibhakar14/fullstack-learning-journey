@@ -7,4 +7,4 @@ const ProjectModel = {
   }
 };
 
-module.exports = ProjectModel;
+export default ProjectModel;
